@@ -1,3 +1,7 @@
+# 1.1.14 (2026-12-29)
+
+* add a privacy policy page for the iOS app
+
 # 1.1.13 (2026-09-20)
 
 * read the CloudFront distribution id from the stack outputs instead of a secret

@@ -226,6 +226,7 @@ emomtimer/
 │   └── countdown_timer.rs  # Drift-correcting timer implementation
 ├── style.css               # Liquid glass UI styling
 ├── index.html              # Application shell
+├── privacy.html            # Privacy policy for the iOS app
 ├── Cargo.toml              # Dependencies and package metadata
 └── README.md               # This file
 ```

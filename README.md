@@ -227,6 +227,7 @@ emomtimer/
 ├── style.css               # Liquid glass UI styling
 ├── index.html              # Application shell
 ├── privacy.html            # Privacy policy for the iOS app
+├── support.html            # Support page for the iOS app
 ├── Cargo.toml              # Dependencies and package metadata
 └── README.md               # This file
 ```

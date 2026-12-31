@@ -92,7 +92,7 @@ jobs:
           aws s3 sync ./dist s3://${S3_BUCKET_NAME} --delete --region ${{ env.AWS_REGION }}
       - name: Set HTML no-cache headers
         run: |
-          for page in index.html privacy.html; do
+          for page in index.html privacy.html support.html; do
             aws s3 cp "./dist/${page}" "s3://${S3_BUCKET_NAME}/${page}" \
               --region ${{ env.AWS_REGION }} \
               --cache-control "no-cache, no-store, must-revalidate" \

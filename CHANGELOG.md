@@ -1,3 +1,7 @@
+# 1.1.15 (2026-12-31)
+
+* add a support page for the iOS app
+
 # 1.1.14 (2026-12-29)
 
 * add a privacy policy page for the iOS app
